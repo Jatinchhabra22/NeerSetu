@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "buildCommand": "cd neersetu-web && npm run build",
+  "outputDirectory": "neersetu-web/build",
+  "devCommand": "cd neersetu-web && npm start",
+  "framework": "create-react-app"
+}
